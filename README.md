@@ -61,6 +61,6 @@ The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools,
 <img width="1600" height="659" alt="WhatsApp Image 2026-11-03 at 11 21 42 AM" src="https://github.com/user-attachments/assets/1d44e4ec-c39d-4bd1-8b6d-db0b405c3a8a" />
 
 ## Results
-1. Successfully designed the D Latch using Synopsys EDA tools.
+1. Successfully designed the D Latch using synopsys EDA tools.
 2. The simulation results verified the correct sequential logic behavior, ensuring that the Q output correctly follows the D input during the positive half cycle of the clock.
 3. The waveform analysis demonstrated the expected timing behavior and performance of the D Latch circuit.
